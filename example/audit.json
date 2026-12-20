@@ -1,0 +1,182 @@
+[
+  {
+    "claim": {
+      "comparison": "",
+      "denominator": "3",
+      "group": "A",
+      "id": "yield",
+      "rule": "eligible",
+      "sha256": "",
+      "unit": "%",
+      "value": "66.7"
+    },
+    "evidence": [
+      {
+        "denominator": 3,
+        "group": "A",
+        "hit_rows": [
+          2,
+          3
+        ],
+        "numerator": 2,
+        "rows": [
+          2,
+          3,
+          4
+        ]
+      }
+    ],
+    "exact": "200/3",
+    "expected": "66.7",
+    "expected_rules_sha256": null,
+    "fixed": {
+      "comparison": "",
+      "file": "events.csv",
+      "group": "A",
+      "places": 1,
+      "rule": "eligible"
+    },
+    "hash_status": "NO_STATED_HASH",
+    "reason": "matches fixed calculation",
+    "rules_hash_status": "UNPINNED",
+    "rules_sha256": "f8e4bec937ff73c706e3cadd6d9b918f577e984e52cab77e733cb77976e8be94",
+    "run_warnings": [
+      "UNPINNED \u2014 rules not independently verified"
+    ],
+    "secondary_triggers": [],
+    "sha256": "1c35cc95e7a8050e93d19d57e56d588f19f94e474473be18fbe56cf3fbcdff73",
+    "source": "events.csv",
+    "status": "PASS",
+    "unit": "%",
+    "unpinned_pass": true,
+    "warnings": [
+      "UNPINNED \u2014 rules not independently verified"
+    ]
+  },
+  {
+    "claim": {
+      "comparison": "B",
+      "denominator": "3/2",
+      "group": "A",
+      "id": "gap",
+      "rule": "eligible",
+      "sha256": "",
+      "unit": "pp",
+      "value": "-16.7"
+    },
+    "evidence": [
+      {
+        "denominator": 3,
+        "group": "A",
+        "hit_rows": [
+          2,
+          3
+        ],
+        "numerator": 2,
+        "rows": [
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "denominator": 2,
+        "group": "B",
+        "hit_rows": [
+          6
+        ],
+        "numerator": 1,
+        "rows": [
+          6,
+          7
+        ]
+      }
+    ],
+    "exact": "50/3",
+    "expected": "16.7",
+    "expected_rules_sha256": null,
+    "fixed": {
+      "comparison": "B",
+      "file": "events.csv",
+      "group": "A",
+      "places": 1,
+      "rule": "eligible"
+    },
+    "hash_status": "NO_STATED_HASH",
+    "reason": "value",
+    "rules_hash_status": "UNPINNED",
+    "rules_sha256": "f8e4bec937ff73c706e3cadd6d9b918f577e984e52cab77e733cb77976e8be94",
+    "run_warnings": [
+      "UNPINNED \u2014 rules not independently verified"
+    ],
+    "secondary_triggers": [],
+    "sha256": "1c35cc95e7a8050e93d19d57e56d588f19f94e474473be18fbe56cf3fbcdff73",
+    "source": "events.csv",
+    "status": "MISMATCH",
+    "unit": "pp"
+  },
+  {
+    "check_evidence": [
+      {
+        "denominator": 2,
+        "group": "B",
+        "hit_rows": [
+          6
+        ],
+        "numerator": 1,
+        "rows": [
+          6,
+          7
+        ]
+      }
+    ],
+    "check_exact": "50",
+    "claim": {
+      "comparison": "",
+      "denominator": "2",
+      "group": "B",
+      "id": "control",
+      "rule": "all",
+      "sha256": "",
+      "unit": "%",
+      "value": "50.0"
+    },
+    "evidence": [
+      {
+        "denominator": 2,
+        "group": "B",
+        "hit_rows": [
+          6
+        ],
+        "numerator": 1,
+        "rows": [
+          6,
+          7
+        ]
+      }
+    ],
+    "exact": "50",
+    "expected": "50.0",
+    "expected_rules_sha256": null,
+    "fixed": {
+      "check": "eligible",
+      "comparison": "",
+      "file": "events.csv",
+      "group": "B",
+      "places": 1,
+      "rule": "all"
+    },
+    "hash_status": "NO_STATED_HASH",
+    "reason": "two methods agree at report precision",
+    "rules_hash_status": "UNPINNED",
+    "rules_sha256": "f8e4bec937ff73c706e3cadd6d9b918f577e984e52cab77e733cb77976e8be94",
+    "run_warnings": [
+      "UNPINNED \u2014 rules not independently verified"
+    ],
+    "secondary_triggers": [],
+    "sha256": "1c35cc95e7a8050e93d19d57e56d588f19f94e474473be18fbe56cf3fbcdff73",
+    "source": "events.csv",
+    "status": "REVIEW",
+    "unit": "%"
+  }
+]

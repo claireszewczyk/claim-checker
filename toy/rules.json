@@ -1,0 +1,5 @@
+{
+  "yield": {"file":"events.csv","group":"A","comparison":"","rule":"eligible","places":1},
+  "gap": {"file":"events.csv","group":"A","comparison":"B","rule":"eligible","places":1},
+  "control": {"file":"events.csv","group":"B","comparison":"","rule":"all","places":1,"check":"eligible"}
+}
